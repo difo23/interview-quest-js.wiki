@@ -108,3 +108,41 @@ La programación dinámica es un método ascendente. Se resuelven primero
 los subejemplares más pequeños y por tanto más simples. Combinando las
 soluciones se obtienen las soluciones de ejemplares sucesivamente más
 grandes hasta llegar al ejemplar original.
+
+
+### Algoritmos Ávidos
+Los algoritmos ávidos o voraces (Greedy Algorithms) son algoritmos que
+toman decisiones de corto alcance, basadas en información inmediatamente
+disponible, sin importar consecuencias futuras.
+Suelen ser bastante simples y se emplean sobre todo para resolver problemas
+de optimización, como por ejemplo, encontrar la secuencia óptima para
+procesar un conjunto de tareas por un computador, hallar el camino mínimo
+de un grafo, etc.
+
+Habitualmente, los elementos que intervienen son:
+• un conjunto o lista de candidatos (tareas a procesar, vértices del
+grafo, etc.);
+• un conjunto de decisiones ya tomadas (candidatos ya escogidos);
+• una función que determina si un conjunto de candidatos es una
+solución al problema (aunque no tiene por qué ser la óptima);
+• una función que determina si un conjunto es completable, es
+decir, si añadiendo a este conjunto nuevos candidatos es posible
+alcanzar una solución al problema, suponiendo que esta exista;
+• una función de selección que escoge el candidato aún no
+seleccionado que es más prometedor;
+• una función objetivo que da el valor/coste de una solución (tiempo
+total del proceso, la longitud del camino, etc.) y que es la que se
+pretende maximizar o minimizar;
+
+Para resolver el problema de optimización hay que encontrar un conjunto de
+candidatos que optimiza la función objetivo. Los algoritmos voraces
+proceden por pasos.
+
+Inicialmente el conjunto de candidatos es vacío. A continuación, en cada
+paso, se intenta añadir al conjunto el mejor candidato de los aún no
+escogidos, utilizando la función de selección. Si el conjunto resultante no es
+completable, se rechaza el candidato y no se le vuelve a considerar en el
+futuro. En caso contrario, se incorpora al conjunto de candidatos escogidos y
+permanece siempre en él. Tras cada incorporación se comprueba si el
+conjunto resultante es una solución del problema. Un algoritmo voraz es
+correcto si la solución así encontrada es siempre óptima

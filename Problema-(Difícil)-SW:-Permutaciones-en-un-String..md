@@ -77,7 +77,9 @@ La imagen siguiente muestra dos variables que son vitales para la condición de 
 ![Counter](https://lh4.googleusercontent.com/hMFIhnRVJ6fWKpg5dv6jBLldiC8VRx4gj7AkfszMmu8uGRbI2tuo_lPzbSeZamX7Qq8oMIgS1cCSRO4Aoj8u3fv0LAhZj98iGvNXkZ2kdyaO-bN6DUg3kVGT4sNPh64urR5nxivl)
 
 
-Creación del objeto frecuenciaCharPt a partir del string pt, esto nos permite tener una tabla hash con cada caracter y su frecuencia:
+#### Creación del objeto frecuenciaCharPt a partir del string pt, esto nos permite tener una tabla hash con cada caracter y su frecuencia:
+
+
 ![Img](https://lh4.googleusercontent.com/4OVFHcKgFS67WjcCA-VKREWGi4T4r8PdDZGryf8tAV87SdygG_pjnH-nNqw3Ceynz-2CEf_1bxamAXdQ-ppdYGZkewFfLFgewzy3jVSmsyWZwqHndyMrEOsNPnFBkzbr4cdQmHiR)
 
 3- Creamos la estrategia de solución Sliding Windows con un tamaño variable nunca mayor al número de caracteres en pt, la condición es ir modificando el tamaño de la ventana por todo el string  para buscar los caracteres consecutivos que coincidan con pt.
@@ -97,6 +99,8 @@ El índice end sirve para aumentar el tamaño de nuestra ventana mientras crece 
 2. Lo siguiente es establecer inmediatamente la condición para comprobar si realmente el número de countMatch coincide con el número de caracteres distintos en pt y se deba retornar el valor true, en caso contrario seguimos buscando.
 
 ![img](https://lh3.googleusercontent.com/mrRD9fwU-B71D7NFqzaelOHrwfwqF1HyTjbKXcuQOOUy56_g1D71rrHYmUrts8AaOxNL5BJ614jevMb_QhQSR7OdtfVl9GpMX9OuM2bumpT_H9cjF12dagVJKHIojYa1kyHqphwo)
+
+
 3. La última parte son las condiciones para incrementar el start de nuestra ventana, si nuestra ventana ya es mayor que el tamaño de nuestro pt es necesario hacer esta operación en donde retiramos un caracter de la venta. Al retirar el caracter debemos observar si su frecuencia ya es cero, en caso de ser cero debemos aumentar su frecuencia en uno y reducir nuestro countMatch en 1 para mantener nuestro conteo coherente mientras trasladamos la ventana.
 
 ![img](https://lh6.googleusercontent.com/2DJp3qLddeKIbb0b_Z8GApdepBmhx_hGQsUd5k7VMm2IDNBvcnukcIuCuQzF6NEqL-5KGxvqFnXaCpcjBBliDq1g1EJnrylHYBjYKqzv5bobI6XFZMkuDoiWdlLPrl1Ib3ErvPiA)

@@ -4,8 +4,8 @@ Given a list of sorted numbers, and two integers k and x, find k closest numbers
 
 Here's an example and some starter code:
 
-def closest_nums(nums, k, x):
- # Fill this in.
+`def closest_nums(nums, k, x):`
+ Fill this in.
  
-print(closest_nums([1, 3, 7, 8, 9], 3, 5))
+`print(closest_nums([1, 3, 7, 8, 9], 3, 5))`
 # [7, 3, 8]
